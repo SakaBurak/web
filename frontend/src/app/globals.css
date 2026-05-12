@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --foreground: 248 248 248;
+  --background: 0 0 0;
+  --silver-glow: 232 232 232;
+  --steel: 74 85 104;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  background: #000;
+  color: rgb(229 229 229);
+}
+
+body {
+  background-image:
+    radial-gradient(1100px 540px at 50% -10%, rgba(59, 130, 246, 0.07), transparent 60%),
+    radial-gradient(900px 600px at 90% 20%, rgba(232, 232, 232, 0.04), transparent 70%),
+    linear-gradient(#000, #050505);
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: var(--font-sans), Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(232, 232, 232, 0.18);
+  color: #fff;
+}
+
+@layer utilities {
+  .text-metal {
+    background: linear-gradient(135deg, #ffffff 0%, #e8e8e8 35%, #9ca3af 70%, #4a5568 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .border-metal {
+    border-image: linear-gradient(135deg, rgba(232, 232, 232, 0.25), rgba(74, 85, 104, 0.05)) 1;
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(232, 232, 232, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(232, 232, 232, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .surface {
+    background: linear-gradient(180deg, rgba(17, 17, 17, 0.9), rgba(10, 10, 10, 0.9));
+    backdrop-filter: blur(8px);
+  }
+
+  .ring-soft {
+    box-shadow: inset 0 0 0 1px rgba(232, 232, 232, 0.08);
+  }
+
+  .ring-metal {
+    box-shadow: inset 0 0 0 1px rgba(232, 232, 232, 0.18);
+  }
+
+  .glow-blue {
+    box-shadow: 0 30px 90px -40px rgba(59, 130, 246, 0.5);
+  }
+
+  .glow-silver {
+    box-shadow: 0 30px 90px -40px rgba(232, 232, 232, 0.35);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(232, 232, 232, 0.18);
+    border-radius: 9999px;
+  }
+}
+
+@layer components {
+  .btn-base {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-medium tracking-wide transition-all duration-300;
+  }
+}
+
+.sheen-mask {
+  position: relative;
+  overflow: hidden;
+}
+.sheen-mask::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.18) 50%,
+    transparent 65%
+  );
+  transform: translateX(-120%);
+  pointer-events: none;
+}
+.sheen-mask:hover::after {
+  animation: sheen 1.2s ease-in-out;
+}

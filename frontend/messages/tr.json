@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "siteName": "KALE Security",
+    "tagline": "Secure Today. Defend Tomorrow.",
+    "homeTitle": "KALE Security — Blockchain, AI ve Savunma için Siber Güvenlik",
+    "homeDescription": "KALE Security, blockchain, yapay zeka ve savunma sanayine uçtan uca siber güvenlik çözümleri sunan Türkiye merkezli bir teknoloji şirketidir."
+  },
+  "nav": {
+    "home": "Anasayfa",
+    "about": "Hakkımızda",
+    "solutions": "Çözümler",
+    "services": "Hizmetler",
+    "team": "Ekip",
+    "blog": "Blog",
+    "careers": "Kariyer",
+    "contact": "İletişim",
+    "demo": "Demo Talep Et"
+  },
+  "hero": {
+    "eyebrow": "Blockchain · AI · Savunma Sanayi",
+    "title": "Yarının savunmasını bugün inşa ediyoruz",
+    "subtitle": "Kritik altyapılarınızı, blockchain protokollerinizi ve yapay zeka modellerinizi devlet sınıfı bir güvenlikle sertleştiriyoruz.",
+    "primaryCta": "Demo Talep Et",
+    "secondaryCta": "Çözümlerimizi İncele",
+    "stats": {
+      "clients": "Sektörde aktif müşteri",
+      "audits": "Tamamlanan denetim",
+      "vulns": "Açıklanan güvenlik açığı",
+      "uptime": "İzleme sürekliliği"
+    }
+  },
+  "sections": {
+    "solutions": {
+      "eyebrow": "Çözümler",
+      "title": "Kurumsal sınıf güvenlik üç dikey üzerinde",
+      "subtitle": "Blockchain protokolleri, üretken yapay zeka ve savunma sanayi için tasarlanmış uçtan uca güvenlik mimarisi."
+    },
+    "industries": {
+      "eyebrow": "Sektörler",
+      "title": "Görev kritik alanlarda kanıtlanmış uzmanlık",
+      "subtitle": "Bankacılık, kamu, enerji ve savunma kuruluşlarına entegre güvenlik mühendisliği sunuyoruz."
+    },
+    "services": {
+      "eyebrow": "Hizmetler",
+      "title": "Uçtan uca siber güvenlik mühendisliği",
+      "subtitle": "Sızma testlerinden kriptografik denetimlere, AI red-team operasyonlarından OT/ICS sertleştirmesine kadar geniş bir yelpaze."
+    },
+    "team": {
+      "eyebrow": "Ekip",
+      "title": "Eski TÜBİTAK, NATO ve Web3 çekirdek geliştiricileri",
+      "subtitle": "On yılı aşkın savunma, kriptografi ve yapay zeka deneyimi olan disiplinli bir kadro."
+    },
+    "blog": {
+      "eyebrow": "Yayınlar",
+      "title": "Sahadan içgörüler & araştırma raporları",
+      "subtitle": "Açık güvenlik açıkları, vaka analizleri ve sektörel teknik içerikler."
+    },
+    "ctaBanner": {
+      "title": "Operasyonel güvenliğinizi bir üst seviyeye taşıyın",
+      "subtitle": "Çözüm danışmanlarımız 24 saat içinde geri dönüş yapar.",
+      "cta": "Demo Talep Et"
+    }
+  },
+  "industries": {
+    "defense": "Savunma",
+    "banking": "Bankacılık",
+    "government": "Kamu",
+    "energy": "Enerji",
+    "blockchain": "Blockchain",
+    "telecom": "Telekom"
+  },
+  "common": {
+    "readMore": "Devamını oku",
+    "viewAll": "Tümünü gör",
+    "loading": "Yükleniyor...",
+    "errorTitle": "Bir hata oluştu",
+    "successTitle": "Başarılı",
+    "submit": "Gönder",
+    "submitting": "Gönderiliyor...",
+    "minRead": "dk okuma",
+    "publishedOn": "Yayım tarihi",
+    "applyNow": "Şimdi Başvur",
+    "openPosition": "Açık Pozisyon",
+    "remote": "Uzaktan",
+    "hybrid": "Hibrit",
+    "onSite": "Ofis",
+    "fullTime": "Tam Zamanlı",
+    "partTime": "Yarı Zamanlı",
+    "contract": "Sözleşmeli",
+    "intern": "Stajyer"
+  },
+  "footer": {
+    "tagline": "Secure Today. Defend Tomorrow.",
+    "rights": "Tüm hakları saklıdır.",
+    "address": "Kayseri / TÜRKİYE",
+    "navTitle": "Site",
+    "solutionsTitle": "Çözümler",
+    "legalTitle": "Yasal",
+    "kvkk": "KVKK Aydınlatma",
+    "privacy": "Gizlilik",
+    "terms": "Kullanım Koşulları"
+  },
+  "about": {
+    "title": "Türkiye'nin savunma odaklı siber güvenlik şirketi",
+    "lead": "KALE Security, blockchain, yapay zeka ve savunma sanayi alanında uzmanlaşmış bir derin teknoloji şirketidir. Eski TÜBİTAK, savunma OEM'leri ve Web3 çekirdek ekiplerinden gelen mühendislerle kuruldu.",
+    "missionTitle": "Misyon",
+    "mission": "Türkiye'nin kritik dijital altyapısını ve milli teknolojilerini saldırılara karşı sertleştirmek.",
+    "visionTitle": "Vizyon",
+    "vision": "Blockchain, AI ve savunma kesişiminde Avrupa'nın güvenlik referansı olmak.",
+    "valuesTitle": "Değerler",
+    "values": [
+      { "title": "Mühendislik disiplini", "body": "Güvenlik bir özellik değil, baştan tasarlanan bir mimari taahhüttür." },
+      { "title": "Şeffaf raporlama", "body": "Bulgularımızı, etkilerini ve uzlaştırma yollarını açık dille paylaşırız." },
+      { "title": "Bağımsızlık", "body": "Hiçbir tedarikçiye veya ürüne bağlı kalmadan tarafsız değerlendirme yaparız." }
+    ]
+  },
+  "solutions": {
+    "title": "Çözümler",
+    "subtitle": "Blockchain, AI ve savunma sanayi için tasarlanmış üç dikey güvenlik hattı.",
+    "viewServices": "İlgili hizmetler"
+  },
+  "services": {
+    "title": "Hizmetler",
+    "subtitle": "Uçtan uca güvenlik mühendisliği hizmetleri."
+  },
+  "team": {
+    "title": "Ekip",
+    "subtitle": "Sahadan gelen, sertifikalı uzmanlardan oluşan disiplinli kadro."
+  },
+  "blog": {
+    "title": "Blog & Haberler",
+    "subtitle": "KaleSec ekibinden teknik içgörüler ve sektör analizleri.",
+    "noPosts": "Henüz yazı yok."
+  },
+  "careers": {
+    "title": "Kariyer",
+    "subtitle": "Kalkanı birlikte güçlendirelim. Açık pozisyonlarımız aşağıda.",
+    "noJobs": "Şu anda açık pozisyon bulunmuyor.",
+    "applyTitle": "Bu pozisyona başvur",
+    "form": {
+      "fullName": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "linkedin": "LinkedIn",
+      "cv": "CV (PDF, DOCX)",
+      "coverLetter": "Ön yazı",
+      "submit": "Başvuruyu Gönder",
+      "success": "Başvurun bize ulaştı. En kısa sürede dönüş yapacağız."
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Projenizi konuşalım. Güvenlik danışmanlarımız size 24 saat içinde dönüş yapar.",
+    "form": {
+      "fullName": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "company": "Şirket",
+      "subject": "Konu",
+      "body": "Mesaj",
+      "submit": "Mesajı Gönder",
+      "success": "Mesajın iletildi. Teşekkürler!"
+    }
+  },
+  "demo": {
+    "title": "Demo Talep Et",
+    "subtitle": "Çözüm danışmanlarımız size özel bir demo planlasın.",
+    "form": {
+      "company": "Şirket",
+      "contactName": "İlgili Kişi",
+      "role": "Pozisyon",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "sector": "Sektör",
+      "projectSize": "Proje büyüklüğü",
+      "interest": "İlgi alanı",
+      "brief": "Projeniz hakkında kısa bilgi",
+      "submit": "Demo Talep Et",
+      "success": "Talebiniz alındı. 1 iş günü içinde geri döneceğiz."
+    },
+    "sector": {
+      "defense": "Savunma Sanayi",
+      "finance": "Finans / Bankacılık",
+      "government": "Kamu / Devlet",
+      "energy": "Enerji",
+      "blockchain": "Blockchain / Web3",
+      "technology": "Teknoloji",
+      "other": "Diğer"
+    },
+    "size": {
+      "small": "Küçük (< 50K USD)",
+      "medium": "Orta (50K — 250K USD)",
+      "large": "Büyük (250K — 1M USD)",
+      "enterprise": "Kurumsal (1M+ USD)"
+    },
+    "interest": {
+      "blockchain": "Blockchain Güvenliği",
+      "ai": "AI / ML Güvenliği",
+      "defense": "Savunma Sistemleri",
+      "audit": "Güvenlik Denetimi",
+      "other": "Diğer"
+    }
+  },
+  "errors": {
+    "required": "Bu alan zorunludur",
+    "invalidEmail": "Geçerli bir e-posta girin",
+    "min": "En az {min} karakter olmalı",
+    "submit": "Form gönderilirken bir hata oluştu. Lütfen tekrar deneyin."
+  }
+}

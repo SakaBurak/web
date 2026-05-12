@@ -1,0 +1,84 @@
+services:
+  # PostgreSQL is OPTIONAL. Start with: docker compose --profile postgres up -d
+  db:
+    image: postgres:16-alpine
+    profiles: ["postgres"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-kalesec}
+      POSTGRES_USER: ${POSTGRES_USER:-kalesec}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kalesec}
+    volumes:
+      - kalesec_db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kalesec}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Mailhog is OPTIONAL (for local SMTP testing without burning the Gmail App Password).
+  # Start with: docker compose --profile mailhog up -d
+  mailhog:
+    image: mailhog/mailhog:latest
+    profiles: ["mailhog"]
+    restart: unless-stopped
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DJANGO_DEBUG: ${DJANGO_DEBUG:-True}
+      DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,backend}
+    volumes:
+      - ./backend:/app
+      - kalesec_media:/app/media
+      - kalesec_static:/app/staticfiles
+    ports:
+      - "8000:8000"
+    command: >-
+      sh -c "python manage.py makemigrations --noinput &&
+             python manage.py migrate --noinput &&
+             python manage.py runserver 0.0.0.0:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/admin/login/"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: dev
+    restart: unless-stopped
+    depends_on:
+      - backend
+    env_file:
+      - .env
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+      INTERNAL_API_URL: ${INTERNAL_API_URL:-http://backend:8000}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+      - frontend_next_cache:/app/.next
+    ports:
+      - "3000:3000"
+    command: ["npm", "run", "dev"]
+
+volumes:
+  kalesec_db_data:
+  kalesec_media:
+  kalesec_static:
+  frontend_node_modules:
+  frontend_next_cache:

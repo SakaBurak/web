@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "siteName": "KALE Security",
+    "tagline": "Secure Today. Defend Tomorrow.",
+    "homeTitle": "KALE Security — Cyber Security for Blockchain, AI and Defense",
+    "homeDescription": "KALE Security is a Türkiye-based deep-tech company delivering end-to-end cyber security for blockchain, AI and defense industries."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "solutions": "Solutions",
+    "services": "Services",
+    "team": "Team",
+    "blog": "Blog",
+    "careers": "Careers",
+    "contact": "Contact",
+    "demo": "Request a Demo"
+  },
+  "hero": {
+    "eyebrow": "Blockchain · AI · Defense",
+    "title": "Building tomorrow's defense, today",
+    "subtitle": "We harden your critical infrastructure, blockchain protocols and AI models with state-grade security.",
+    "primaryCta": "Request a Demo",
+    "secondaryCta": "Explore Solutions",
+    "stats": {
+      "clients": "Active enterprise clients",
+      "audits": "Audits completed",
+      "vulns": "Vulnerabilities disclosed",
+      "uptime": "Continuous monitoring"
+    }
+  },
+  "sections": {
+    "solutions": {
+      "eyebrow": "Solutions",
+      "title": "Enterprise-grade security across three verticals",
+      "subtitle": "End-to-end security architecture engineered for blockchain protocols, generative AI and the defense industry."
+    },
+    "industries": {
+      "eyebrow": "Industries",
+      "title": "Proven expertise across mission-critical domains",
+      "subtitle": "We embed security engineering with banking, government, energy and defense organizations."
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "End-to-end cyber security engineering",
+      "subtitle": "From penetration tests and cryptographic audits to AI red-teaming and OT/ICS hardening."
+    },
+    "team": {
+      "eyebrow": "Team",
+      "title": "Former TÜBİTAK, NATO and Web3 core contributors",
+      "subtitle": "A disciplined squad with over a decade of defense, cryptography and AI experience."
+    },
+    "blog": {
+      "eyebrow": "Insights",
+      "title": "Field-tested research & technical write-ups",
+      "subtitle": "Public disclosures, case studies and industry deep-dives."
+    },
+    "ctaBanner": {
+      "title": "Take your operational security to the next level",
+      "subtitle": "Our solution architects respond within 24 hours.",
+      "cta": "Request a Demo"
+    }
+  },
+  "industries": {
+    "defense": "Defense",
+    "banking": "Banking",
+    "government": "Government",
+    "energy": "Energy",
+    "blockchain": "Blockchain",
+    "telecom": "Telecom"
+  },
+  "common": {
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "loading": "Loading...",
+    "errorTitle": "Something went wrong",
+    "successTitle": "Success",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "minRead": "min read",
+    "publishedOn": "Published",
+    "applyNow": "Apply now",
+    "openPosition": "Open position",
+    "remote": "Remote",
+    "hybrid": "Hybrid",
+    "onSite": "On-site",
+    "fullTime": "Full-time",
+    "partTime": "Part-time",
+    "contract": "Contract",
+    "intern": "Intern"
+  },
+  "footer": {
+    "tagline": "Secure Today. Defend Tomorrow.",
+    "rights": "All rights reserved.",
+    "address": "Kayseri / TÜRKİYE",
+    "navTitle": "Site",
+    "solutionsTitle": "Solutions",
+    "legalTitle": "Legal",
+    "kvkk": "KVKK Disclosure",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "about": {
+    "title": "Türkiye's defense-first cyber security company",
+    "lead": "KALE Security is a deep-tech firm specialized in blockchain, AI and defense industries. We were founded by engineers from TÜBİTAK, defense OEMs and Web3 core teams.",
+    "missionTitle": "Mission",
+    "mission": "Harden Türkiye's critical digital infrastructure and national technologies against attacks.",
+    "visionTitle": "Vision",
+    "vision": "Become Europe's reference security partner at the intersection of blockchain, AI and defense.",
+    "valuesTitle": "Values",
+    "values": [
+      { "title": "Engineering discipline", "body": "Security is not a feature; it is an architectural commitment from day one." },
+      { "title": "Transparent reporting", "body": "We share our findings, impact analysis and remediation paths in plain language." },
+      { "title": "Independence", "body": "We provide unbiased assessment without being tied to any vendor or product." }
+    ]
+  },
+  "solutions": {
+    "title": "Solutions",
+    "subtitle": "Three vertical security tracks engineered for blockchain, AI and defense.",
+    "viewServices": "Related services"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "End-to-end security engineering services."
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "A disciplined squad of certified, field-tested experts."
+  },
+  "blog": {
+    "title": "Blog & News",
+    "subtitle": "Technical insights and industry analysis from the KaleSec team.",
+    "noPosts": "No posts yet."
+  },
+  "careers": {
+    "title": "Careers",
+    "subtitle": "Help us strengthen the shield. Open positions below.",
+    "noJobs": "There are no open positions right now.",
+    "applyTitle": "Apply for this position",
+    "form": {
+      "fullName": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "linkedin": "LinkedIn",
+      "cv": "CV (PDF, DOCX)",
+      "coverLetter": "Cover letter",
+      "submit": "Submit application",
+      "success": "Your application is on its way. We'll get back to you soon."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's talk about your project. Our security advisors respond within 24 hours.",
+    "form": {
+      "fullName": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "subject": "Subject",
+      "body": "Message",
+      "submit": "Send message",
+      "success": "Your message is in. Thank you!"
+    }
+  },
+  "demo": {
+    "title": "Request a Demo",
+    "subtitle": "Let our solution architects schedule a tailored demo for you.",
+    "form": {
+      "company": "Company",
+      "contactName": "Contact name",
+      "role": "Role",
+      "email": "Email",
+      "phone": "Phone",
+      "sector": "Sector",
+      "projectSize": "Project size",
+      "interest": "Area of interest",
+      "brief": "Brief about your project",
+      "submit": "Request demo",
+      "success": "Your request has been received. We'll respond within one business day."
+    },
+    "sector": {
+      "defense": "Defense Industry",
+      "finance": "Finance / Banking",
+      "government": "Government",
+      "energy": "Energy",
+      "blockchain": "Blockchain / Web3",
+      "technology": "Technology",
+      "other": "Other"
+    },
+    "size": {
+      "small": "Small (< 50K USD)",
+      "medium": "Medium (50K — 250K USD)",
+      "large": "Large (250K — 1M USD)",
+      "enterprise": "Enterprise (1M+ USD)"
+    },
+    "interest": {
+      "blockchain": "Blockchain Security",
+      "ai": "AI / ML Security",
+      "defense": "Defense Systems",
+      "audit": "Security Audits",
+      "other": "Other"
+    }
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "min": "Must be at least {min} characters",
+    "submit": "An error occurred while submitting. Please try again."
+  }
+}
